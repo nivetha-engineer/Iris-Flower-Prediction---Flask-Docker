@@ -1,0 +1,6 @@
+#This prevents unnecessary files from being copied into your Docker image.
+venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
